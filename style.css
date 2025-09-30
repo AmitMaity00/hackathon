@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 40px; background: #f0f4f7; }
+h1 { color: #333; }
+table { border-collapse: collapse; width: 80%; margin-bottom: 20px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+button { padding: 10px 20px; margin-right: 10px; cursor: pointer; background-color: #007bff; color: white; border: none; border-radius: 4px; }
+button:hover { background-color: #0056b3; }
+#result { margin-top: 20px; font-weight: bold; color: #d9534f; }

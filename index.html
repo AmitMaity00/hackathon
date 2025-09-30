@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Academic Scheduler</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Smart Academic Scheduler</h1>
+    <div>
+        <table id="scheduleTable">
+            <thead>
+                <tr><th>Class</th><th>Teacher</th><th>Time Slot</th></tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><input type="text" class="class-input"></td>
+                    <td><input type="text" class="teacher-input"></td>
+                    <td><input type="text" class="time-input" placeholder="e.g. 10:00-11:00"></td>
+                </tr>
+            </tbody>
+        </table>
+        <button onclick="addRow()">Add More Classes</button>
+        <button onclick="saveSchedule()">Save Schedule & Check Clash</button>
+    </div>
+    <div id="result"></div>
+    <script src="script.js"></script>
+</body>
+</html>
